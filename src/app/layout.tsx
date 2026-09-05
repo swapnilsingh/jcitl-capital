@@ -8,6 +8,7 @@ import { Footer } from "@/components/Footer";
 import { CookieAccessGate, CookieNotice } from "@/components/CookieNotice";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE, organizationSchema, websiteSchema } from "@/lib/seo";
+import { Analytics } from "@vercel/analytics/next";
 
 const libreFranklin = Libre_Franklin({
   variable: "--font-libre-franklin",
@@ -118,6 +119,7 @@ export default function RootLayout({
           </>
         </CookieAccessGate>
         <CookieNotice />
+        <Analytics />
       </body>
     </html>
   );
