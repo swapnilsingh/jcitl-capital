@@ -5,11 +5,7 @@ import { SmoothScroll } from "@/components/SmoothScroll";
 import { Loader } from "@/components/Loader";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
-import {
-  ConsentAwareAnalytics,
-  CookieAccessGate,
-  CookieNotice,
-} from "@/components/CookieNotice";
+import { CookieAccessGate, CookieNotice } from "@/components/CookieNotice";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE, organizationSchema, websiteSchema } from "@/lib/seo";
 
@@ -122,7 +118,6 @@ export default function RootLayout({
           </>
         </CookieAccessGate>
         <CookieNotice />
-        <ConsentAwareAnalytics />
       </body>
     </html>
   );

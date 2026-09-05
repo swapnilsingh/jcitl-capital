@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { Analytics } from "@vercel/analytics/next";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
@@ -156,24 +155,4 @@ export function CookieNotice() {
       </div>
     </div>
   );
-}
-
-export function ConsentAwareAnalytics() {
-  const [enabled, setEnabled] = useState(false);
-
-  useEffect(() => {
-    const syncPreference = () => {
-      const preference = getStoredCookiePreference();
-      setEnabled(preference === "all");
-    };
-
-    syncPreference();
-    window.addEventListener("cookie-preference-change", syncPreference);
-
-    return () => {
-      window.removeEventListener("cookie-preference-change", syncPreference);
-    };
-  }, []);
-
-  return enabled ? <Analytics /> : null;
 }
