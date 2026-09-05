@@ -1,0 +1,41 @@
+{
+  "contact": {
+    "kicker": "Contact",
+    "title": "Start a conversation with the group.",
+    "lede": "Tell us which practice fits, Advisory, Venture Capital, Private Equity, or M&A, and a principal will respond personally.",
+    "channels": [
+      {
+        "label": "General enquiries",
+        "value": "info@jcitl.com",
+        "href": "mailto:info@jcitl.com"
+      },
+      {
+        "label": "Media & press",
+        "value": "press@jcitl.com",
+        "href": "mailto:press@jcitl.com"
+      },
+      {
+        "label": "Careers",
+        "value": "careers@jcitl.com",
+        "href": "mailto:careers@jcitl.com"
+      }
+    ],
+    "steps": [
+      {
+        "n": "01",
+        "title": "You reach out",
+        "body": "Tell us as much as you'd like to. It stays confidential."
+      },
+      {
+        "n": "02",
+        "title": "We respond personally",
+        "body": "Within two business days, we get back to you."
+      },
+      {
+        "n": "03",
+        "title": "We scope it together",
+        "body": "If we're the right fit, we'll propose next steps."
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0a0c;
+  --bg-elev: #101014;
+  --bg-elev-2: #15151a;
+  --fg: #ece9e3;
+  --fg-muted: #9d9a92;
+  --fg-faint: #6c6962;
+  --line: rgba(236, 233, 227, 0.1);
+  --line-strong: rgba(236, 233, 227, 0.18);
+  --accent: #c2a06a;
+  --accent-dim: #8c7549;
+  /* Reserved for emphasis on important words only. */
+  --red: #d9534f;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elev: var(--bg-elev);
+  --color-bg-elev-2: var(--bg-elev-2);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-faint: var(--fg-faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-dim: var(--accent-dim);
+  --color-red: var(--red);
+
+  --font-sans: var(--font-libre-franklin);
+  --font-serif: var(--font-display);
+  --font-mono: var(--font-mono-jb);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  /* No grey tap-flash on iOS; the UI has its own hover/active states. */
+  -webkit-tap-highlight-color: transparent;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  /* Clip stray horizontal overflow at the scroll root; keeps the fixed nav
+     centered on mobile. `clip` avoids making a scroll container. */
+  overflow-x: clip;
+}
+
+/* Touch devices (iOS especially) zoom the page when a focused control is under
+   16px. Force form fields to 16px there so focusing them doesn't jump-zoom
+   (!important to beat Tailwind's text-sm on the fields). */
+@media (pointer: coarse) {
+  input,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Belt-and-suspenders horizontal clip (see <html> above). */
+  overflow-x: clip;
+}
+
+/* Fixed gradient layer behind every section; reliable on mobile. */
+.site-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -50;
+  pointer-events: none;
+  background:
+    radial-gradient(90% 55% at 50% 0%, rgba(194, 160, 106, 0.08), transparent 55%),
+    radial-gradient(80% 50% at 100% 100%, rgba(110, 122, 156, 0.07), transparent 55%),
+    linear-gradient(160deg, #1b1b23 0%, #101016 38%, #0b0b0e 68%, #08080a 100%);
+}
+
+::selection {
+  background: rgba(194, 160, 106, 0.25);
+  color: #fff;
+}
+
+/* Eyebrow / section kicker — bold caps. */
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: var(--font-serif), system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1.08rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: inherit;
+  opacity: 1;
+  position: relative;
+  z-index: 1;
+}
+
+/* Title-only section kicker with accent bar. */
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: var(--font-serif), system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1.08rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg);
+}
+.section-kicker::before {
+  content: "";
+  flex: none;
+  width: 3px;
+  height: 1em;
+  background: var(--accent);
+}
+
+.display {
+  font-family: var(--font-serif), system-ui, sans-serif;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.hairline {
+  border-color: var(--line);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  animation: reveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes reveal {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+a,
+button {
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.roadmap-glow {
+  animation: roadmap-glow 3.2s ease-in-out infinite;
+}
+
+@keyframes roadmap-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(194, 160, 106, 0);
+  }
+  50% {
+    box-shadow:
+      0 0 0 7px rgba(194, 160, 106, 0.05),
+      0 0 26px rgba(194, 160, 106, 0.28);
+  }
+}
+
+.scroll-bead {
+  animation: scroll-bead 1.9s cubic-bezier(0.76, 0, 0.24, 1) infinite;
+}
+
+@keyframes scroll-bead {
+  0% {
+    transform: translateY(-110%);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(420%);
+    opacity: 0;
+  }
+}
+
+/* Respect the OS "reduce motion" setting (iOS/macOS/Windows/Android/Linux).
+   Collapse animations/transitions to a near-instant single run instead of
+   removing them — this lets one-shot reveals (.reveal) finish at their final
+   state (opacity:1) rather than getting stuck invisible. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

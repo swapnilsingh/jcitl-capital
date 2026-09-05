@@ -1,0 +1,93 @@
+{
+  "hero": {
+    "kicker": "Our Businesses",
+    "title": "Four practices. One parent group.",
+    "lede": "JCiTL operates four specialist practices, each built to serve a different part of the capital journey — from an early raise to a structured exit."
+  },
+  "verticals": [
+    {
+      "id": "advisory",
+      "kicker": "Advisory",
+      "title": "Structuring and transaction support, built to move.",
+      "lede": "JCiTL Advisory is the group's advisory practice, connecting founders and investors and structuring the transactions that follow. It operates under its own brand at jcitladvisory.com.",
+      "focus": [
+        {
+          "title": "Fundraise readiness",
+          "body": "Pressure-testing the raise before it goes to market: the model, the narrative, and the data room."
+        },
+        {
+          "title": "Investor matching",
+          "body": "Warm introductions to the investors who genuinely fit a company's stage and thesis."
+        },
+        {
+          "title": "Transaction structuring",
+          "body": "Term sheets, structuring, and closing support once a deal is on the table."
+        }
+      ],
+      "cta": { "label": "Visit JCiTL Advisory", "href": "https://jcitladvisory.com", "external": true }
+    },
+    {
+      "id": "venture-capital",
+      "kicker": "Venture Capital",
+      "title": "Backing early conviction, at the right stage.",
+      "lede": "Our venture capital practice invests directly in early and growth-stage companies where we see a genuine, well-evidenced edge.",
+      "focus": [
+        {
+          "title": "Stage",
+          "body": "Pre-seed through Series A, where conviction and evidence matter more than scale."
+        },
+        {
+          "title": "Thesis",
+          "body": "Backing founders building in sectors we understand deeply enough to add more than capital."
+        },
+        {
+          "title": "Involvement",
+          "body": "Board seats and hands-on support where it's wanted, and space where it isn't."
+        }
+      ],
+      "cta": { "label": "Talk to the Venture Capital team", "href": "/contact" }
+    },
+    {
+      "id": "private-equity",
+      "kicker": "Private Equity",
+      "title": "Structured capital for proven, scaling businesses.",
+      "lede": "Our private equity practice backs profitable, growth-stage businesses with structured capital, majority or minority, built around the business's own growth plan.",
+      "focus": [
+        {
+          "title": "Profile",
+          "body": "Established, cash-generating businesses looking to scale, professionalise, or recapitalise."
+        },
+        {
+          "title": "Structure",
+          "body": "Equity, structured equity, or hybrid instruments, shaped around the business rather than a template."
+        },
+        {
+          "title": "Governance",
+          "body": "Board-level support without operational overreach — the management team stays in charge of the business."
+        }
+      ],
+      "cta": { "label": "Talk to the Private Equity team", "href": "/contact" }
+    },
+    {
+      "id": "mergers-and-acquisitions",
+      "kicker": "Mergers & Acquisitions",
+      "title": "Structuring, negotiating, and closing the right deal.",
+      "lede": "Our M&A practice advises on acquisitions, mergers, and exits, from the first conversation through to signing and closing.",
+      "focus": [
+        {
+          "title": "Sell-side",
+          "body": "Positioning a business for sale, running a structured process, and negotiating the best available terms."
+        },
+        {
+          "title": "Buy-side",
+          "body": "Sourcing, evaluating, and structuring acquisitions that fit a buyer's actual strategy."
+        },
+        {
+          "title": "Diligence & closing",
+          "body": "Coordinating legal, financial, and commercial diligence through to a clean close."
+        }
+      ],
+      "cta": { "label": "Talk to the M&A team", "href": "/contact" }
+    }
+  ]
+}
