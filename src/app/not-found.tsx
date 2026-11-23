@@ -5,7 +5,7 @@ import { TextEffect } from "@/components/motion/text-effect";
 export const metadata: Metadata = {
   title: "Page not found",
   description:
-    "The page you were looking for could not be found. Return to JCiTL — a diversified capital group across Advisory, Venture Capital, Private Equity, and M&A.",
+    "The page you were looking for could not be found. Return to JCiTL, the parent company of a group of specialist businesses.",
 };
 
 export default function NotFound() {
@@ -30,17 +30,16 @@ export default function NotFound() {
             as="h1"
             per="word"
             preset="blur"
-            highlightPhrase="right practice."
+            highlightPhrase="not here."
             highlightClassName="text-accent"
             className="display text-[2.4rem] leading-[1.05] text-fg sm:text-5xl lg:text-6xl"
           >
-            {"This page didn't reach the right practice."}
+            {"This page is not here."}
           </TextEffect>
 
           <p className="mt-8 max-w-md text-base leading-relaxed text-fg-muted">
-            The page you were looking for has moved, been retired, or never
-            existed. Whatever you were after, the rest of the group is a click
-            away.
+            It may have moved or never existed. The rest of the group is one
+            click away.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-4">

@@ -49,19 +49,39 @@ export function Nav() {
   const isItemOpen = (sections?: typeof nav[number]["sections"]) =>
     sections?.some((s) => isSectionOpen(s.href));
 
+  // On the home page, "/" and "/#section" links scroll in place through Lenis
+  // (scroll-margin clears the fixed nav). Elsewhere they navigate normally and the
+  // sections' scroll-margin keeps headings clear of the nav on arrival.
   const handleHomeClick = (e: MouseEvent<HTMLAnchorElement>, href: string) => {
     close();
 
-    if (href !== "/" || window.location.pathname !== "/") return;
+    if (window.location.pathname !== "/") return;
+    if (href !== "/" && !href.startsWith("/#")) return;
+
+    const id = href.startsWith("/#") ? href.slice(2) : "";
+    const target = id ? document.getElementById(id) : null;
+    if (id && !target) return;
 
     e.preventDefault();
 
+    // Lenis already honours the sections' scroll-margin (scroll-mt-24), which
+    // clears the fixed nav; only fall back to an explicit offset without one.
+    const margin = target
+      ? Number.parseFloat(getComputedStyle(target).scrollMarginTop) || 0
+      : 0;
+    const offset = margin ? 0 : -96;
     const lenis = getLenis();
-    if (lenis) {
+
+    if (target) {
+      if (lenis) lenis.scrollTo(target, { offset });
+      else target.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (lenis) {
       lenis.scrollTo(0);
     } else {
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
+
+    window.history.replaceState(null, "", id ? `/#${id}` : "/");
   };
 
   // Lock page scroll while the mobile menu is open.
@@ -90,7 +110,12 @@ export function Nav() {
             className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-white/40 to-transparent"
           />
 
-          <Link href="/" className="relative z-10 shrink-0" aria-label="JCiTL home">
+          <Link
+            href="/"
+            onClick={(e) => handleHomeClick(e, "/")}
+            className="relative z-10 shrink-0"
+            aria-label="JCiTL home"
+          >
             <Image
               src="/logo/white_logo.png"
               alt="JCiTL"

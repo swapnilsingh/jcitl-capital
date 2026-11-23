@@ -1,72 +1,27 @@
 {
   "hero": {
-    "kicker": "A Diversified Capital Group",
-    "title": "One firm. Four disciplines of capital.",
-    "tagline": "Elevating Value. Leading with Integrity.",
-    "lede": "JCiTL is the parent group behind four specialist practices — Advisory, Venture Capital, Private Equity, and Mergers & Acquisitions — each built to move capital and ambition forward with rigour, and each held to the same standard of care.",
+    "kicker": "The JCiTL Group",
+    "title": "One group. Specialist businesses. A single standard.",
+    "lede": "JCiTL is the parent company of a group of specialist businesses across advisory, investment and technology. Each one leads in its own field, and all of them answer to the same standard of care.",
     "primary": {
       "label": "Explore our businesses",
-      "href": "/businesses"
+      "href": "#businesses"
     },
     "secondary": {
-      "label": "Start a conversation",
+      "label": "Get in touch",
       "href": "/contact"
     }
   },
-  "partners": {
-    "label": "Four disciplines, one standard",
-    "items": [
-      "Advisory",
-      "Venture Capital",
-      "Private Equity",
-      "Mergers & Acquisitions",
-      "Family Offices",
-      "Founders",
-      "Institutional Investors",
-      "Corporates"
-    ]
-  },
-  "proof": {
-    "kicker": "Why We're Built This Way",
-    "title": "Capital rarely fits inside one discipline.",
-    "columns": [
-      {
-        "label": "The Landscape",
-        "points": [
-          {
-            "value": "~$12Bn",
-            "label": "raised by Indian startups in 2025 (₹1,14,000 crore)"
-          },
-          {
-            "value": "#3",
-            "label": "in the most-funded startup ecosystem; after the US and the UK"
-          }
-        ]
-      },
-      {
-        "label": "The Response",
-        "points": [
-          {
-            "value": "4",
-            "label": "specialist practices under one group — Advisory, Venture Capital, Private Equity, and M&A"
-          },
-          {
-            "value": "1",
-            "label": "standard of diligence and integrity carried across every engagement"
-          }
-        ]
-      }
-    ]
-  },
-  "verticals": {
-    "kicker": "What We Do",
-    "intro": "Specialist businesses. One shared standard.",
+  "businesses": {
+    "kicker": "Our Businesses",
+    "title": "Five businesses. One shared standard.",
+    "note": "Not sure which business fits? Tell us what you need and we will point you to the right team.",
     "items": [
       {
         "index": "01",
         "id": "advisory",
         "name": "Advisory",
-        "blurb": "Structuring and transaction support, operating as JCiTL Advisory",
+        "blurb": "Advisory for founders and businesses, run as JCiTL Advisory.",
         "href": "https://jcitladvisory.com",
         "external": true
       },
@@ -74,96 +29,36 @@
         "index": "02",
         "id": "venture-capital",
         "name": "Venture Capital",
-        "blurb": "Backing early conviction, at the right stage",
-        "href": "/businesses#venture-capital"
+        "blurb": "Investing in early-stage companies.",
+        "href": "/contact"
       },
       {
         "index": "03",
         "id": "private-equity",
         "name": "Private Equity",
-        "blurb": "Structured capital for proven, scaling businesses",
-        "href": "/businesses#private-equity"
+        "blurb": "Investing in established, growing businesses.",
+        "href": "/contact"
       },
       {
         "index": "04",
         "id": "mergers-and-acquisitions",
         "name": "Mergers & Acquisitions",
-        "blurb": "Structuring, negotiating, and closing the right deal",
-        "href": "/businesses#mergers-and-acquisitions"
+        "blurb": "Advising on mergers, acquisitions and exits.",
+        "href": "/contact"
       },
       {
         "index": "05",
         "id": "it-services",
-        "name": "IT Services",
-        "blurb": "JCiTL IT Service Private Limited, our upcoming technology venture",
-        "href": "/businesses#it-services",
+        "name": "JCiTL IT Services",
+        "blurb": "Technology services for businesses, through JCiTL IT Service Private Limited.",
         "status": "Coming soon"
       }
     ]
   },
-  "whyBangalore": {
-    "kicker": "Why Bengaluru",
-    "title": "We sit at the epicentre of India's startup engine.",
-    "subline": "Every practice under the group is embedded in this value-creating ecosystem — we operate from the inside.",
-    "points": [
-      "Unmatched technical talent, the deepest engineering bench in the country",
-      "Mature founder network, repeat and experienced entrepreneurs, not first-timers",
-      "Highly evolved local ecosystem, infrastructure, capital, and talent already co-located"
-    ],
-    "chart": {
-      "caption": "Share of India's startup funding by city, 2025",
-      "source": "Source: Inc42, Indian Tech Startup Funding Report 2025",
-      "slices": [
-        {
-          "city": "Bengaluru",
-          "amount": 4.6,
-          "pct": 41.8,
-          "color": "#E7C88A",
-          "highlight": true
-        },
-        {
-          "city": "Delhi NCR",
-          "amount": 2.2,
-          "pct": 20.0,
-          "color": "#C4C4CB"
-        },
-        {
-          "city": "Mumbai",
-          "amount": 2.0,
-          "pct": 18.2,
-          "color": "#A6A6AE"
-        },
-        {
-          "city": "Hyderabad",
-          "amount": 0.5,
-          "pct": 4.5,
-          "color": "#8B8B94"
-        },
-        {
-          "city": "Pune",
-          "amount": 0.45,
-          "pct": 4.1,
-          "color": "#71717A"
-        },
-        {
-          "city": "Chennai",
-          "amount": 0.43,
-          "pct": 3.9,
-          "color": "#585860"
-        },
-        {
-          "city": "Other cities",
-          "amount": 0.82,
-          "pct": 7.5,
-          "color": "#3F3F47"
-        }
-      ]
-    }
-  },
   "closerCta": {
-    "headline": "Four disciplines. One standard of care.",
+    "headline": "Different businesses. One standard of care.",
     "cta": {
-      "label": "Start a conversation",
+      "label": "Get in touch",
       "href": "/contact"
     }
   }

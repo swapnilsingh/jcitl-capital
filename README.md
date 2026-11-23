@@ -4,8 +4,9 @@ This is a brand-new codebase for **jcitl.com**, built after the original
 advisory business moved to **jcitladvisory.com**. It reuses the visual
 identity (logo, dark/gold theme, typography, animation language) of the
 previous jcitl.com codebase, but the content is new: jcitl.com is now
-positioned as the parent group behind four practices — **Advisory, Venture
-Capital, Private Equity, and Mergers & Acquisitions**.
+positioned as the parent company of a group of specialist businesses:
+**Advisory, Venture Capital, Private Equity, Mergers & Acquisitions**, and the
+upcoming **JCiTL IT Service Private Limited** (IT Services, coming soon).
 
 The original `jcitl-website` and `jcitl-main-website` folders were **not**
 modified in any way — this project lives entirely on its own.
@@ -39,24 +40,27 @@ All page copy lives in `src/content/*.json`, aggregated through
 `src/content/site.ts` — the same pattern as the original site. Edit the JSON
 files to change copy without touching components.
 
-- `global.json` — nav + footer
-- `home.json` — homepage sections (hero, marquee, proof stats, the four
-  practice cards, the Bengaluru chart, closing CTA)
-- `about.json` — mission, story, values, philosophy, leadership
-- `businesses.json` — the four practice write-ups on `/businesses`
-- `contact.json` — contact channels and steps
+- `global.json` — nav (Businesses, About, Careers, Contact) + footer
+- `home.json` — the landing page sections (hero, businesses, closing CTA)
+- `about.json` — the About and Leadership sections on the home page
+- `contact.json` — contact page copy, channels and steps
 
 ## Pages
 
-`/`, `/about`, `/businesses` (Advisory / Venture Capital / Private Equity /
-M&A), `/contact`, `/careers`, plus `/privacy-policy`, `/terms-of-use`,
-`/cookie-policy`, and `/cookie-rejected`.
+The site is deliberately lean: one landing page plus Contact, Careers and the
+legal pages.
 
-The **Advisory** card/section links out to `https://jcitladvisory.com`
-(external link) since that practice runs its own site. The other three
-practices currently route to `/contact` for the venture capital and private
-equity teams, and to sections on `/businesses` — adjust these once you
-decide how each practice's own lead-gen should work.
+- `/` — the landing page, with sections `#businesses`, `#about` and
+  `#leadership`, and a closing call to action
+- `/contact`, `/careers`
+- `/privacy-policy`, `/terms-of-use`, `/cookie-policy`, `/cookie-rejected`
+
+The old standalone `/about` and `/businesses` routes were removed.
+`next.config.ts` permanently redirects them to `/#about` and `/#businesses`.
+
+The **Advisory** business links out to `https://jcitladvisory.com` since it
+runs its own site. The other businesses currently route enquiries to
+`/contact`; adjust this once each business's own lead-gen is decided.
 
 ## Before you launch — please review
 
@@ -77,7 +81,7 @@ Before going live:
    a lawyer sign off before publishing.
 2. **Team/leadership section** only features the Managing Director (using
    the same photo from the original site). Add any other leadership you want
-   featured under `about.json` → `team`.
+   featured in the home page's Leadership section (`about.json`).
 3. **Social links** (`global.json` → `footer.social`) were carried over
    unchanged (LinkedIn/X/YouTube). Confirm whether these accounts should stay
    with the parent brand or move to JCiTL Advisory.

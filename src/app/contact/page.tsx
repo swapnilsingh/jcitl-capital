@@ -9,7 +9,7 @@ import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Contact",
   description:
-    "Start a conversation with JCiTL. Tell us which practice fits — Advisory, Venture Capital, Private Equity, or M&A — and a principal will respond personally.",
+    "Contact JCiTL about Advisory, Venture Capital, Private Equity, M&A or IT Services (coming soon). We respond personally.",
   path: "/contact",
 });
 
@@ -83,8 +83,7 @@ export default function ContactPage() {
               <ContactForm recipient="info@jcitl.com" />
             </div>
             <p className="mt-6 text-sm leading-relaxed text-fg-faint">
-              All enquiries are confidential and scoped directly with a principal
-              of the firm.
+              All enquiries are kept confidential.
             </p>
           </div>
 

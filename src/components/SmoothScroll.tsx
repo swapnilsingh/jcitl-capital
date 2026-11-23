@@ -55,7 +55,12 @@ export function SmoothScroll() {
       const target = document.querySelector(hash);
       if (!target) return;
       e.preventDefault();
-      lenis.scrollTo(target as HTMLElement, { offset: -90 });
+      // Lenis applies the target's scroll-margin itself; only offset for the
+      // fixed nav when the target has none.
+      const margin =
+        Number.parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+      lenis.scrollTo(target as HTMLElement, { offset: margin ? 0 : -90 });
+      window.history.replaceState(null, "", hash);
     };
     document.addEventListener("click", onClick);
 

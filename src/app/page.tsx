@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/Hero";
-import { HeroBlend } from "@/components/HeroBlend";
-import { Marquee } from "@/components/Marquee";
-import { Proof } from "@/components/Proof";
-import { Verticals } from "@/components/Verticals";
-import { WhyBangalore } from "@/components/WhyBangalore";
+import { Businesses } from "@/components/Businesses";
+import { About, Leadership } from "@/components/About";
 import { CloserCTA } from "@/components/CloserCTA";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE, pageMetadata, breadcrumbSchema } from "@/lib/seo";
@@ -21,11 +18,9 @@ export default function Home() {
     <main>
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }])} />
       <Hero />
-      <HeroBlend />
-      <Marquee />
-      <Proof />
-      <Verticals />
-      <WhyBangalore />
+      <Businesses />
+      <About />
+      <Leadership />
       <CloserCTA />
     </main>
   );

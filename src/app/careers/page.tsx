@@ -18,7 +18,7 @@ export default function CareersPage() {
       <PageHero
         kicker="Careers"
         title="Want to be part of JCiTL?"
-        lede="We're a small group covering Advisory, Venture Capital, Private Equity, and M&A — and we hire deliberately, not on a schedule. If that sounds like a fit, tell us where."
+        lede="JCiTL is a small group of specialist businesses across advisory, investment and, soon, IT services. We hire deliberately, not on a schedule."
         titlePer="char"
         highlights={[{ phrase: "i", className: "text-red" }]}
       />
@@ -29,11 +29,9 @@ export default function CareersPage() {
               No open roles listed right now.
             </h2>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-fg-muted">
-              We don&apos;t run a standing job board — mandates get staffed as
-              they come in, across every business in the group. If you
-              think you&apos;d be useful to any JCiTL business, including
-              our upcoming IT services venture, write to us directly with a
-              short note on what you&apos;d bring.
+              If you think you&apos;d be useful to a JCiTL business,
+              including our upcoming IT services company, send a short note
+              on what you&apos;d bring.
             </p>
             <div className="mt-8">
               <ArrowLink href="mailto:careers@jcitl.com">
