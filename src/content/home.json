@@ -2,7 +2,7 @@
   "hero": {
     "kicker": "The JCiTL Group",
     "title": "One group. Specialist businesses. A single standard.",
-    "lede": "JCiTL is the parent company of a group of specialist businesses across advisory, investment and technology. Each one leads in its own field, and all of them answer to the same standard of care.",
+    "lede": "Ideas need advice. Ambition needs capital. Growth needs technology. JCiTL brings all three under one name you can trust.",
     "primary": {
       "label": "Explore our businesses",
       "href": "#businesses"
@@ -21,9 +21,7 @@
         "index": "01",
         "id": "advisory",
         "name": "Advisory",
-        "blurb": "Advisory for founders and businesses, run as JCiTL Advisory.",
-        "href": "https://jcitladvisory.com",
-        "external": true
+        "blurb": "Advisory for founders and businesses."
       },
       {
         "index": "02",
@@ -49,8 +47,8 @@
       {
         "index": "05",
         "id": "it-services",
-        "name": "JCiTL IT Services",
-        "blurb": "Technology services for businesses, through JCiTL IT Service Private Limited.",
+        "name": "IT Services",
+        "blurb": "Technology services for businesses.",
         "status": "Coming soon"
       }
     ]
