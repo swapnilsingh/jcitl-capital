@@ -22,20 +22,10 @@ function CardBody({ b }: { b: BusinessCard }) {
       <h3 className="display mt-5 text-xl text-fg sm:text-2xl">{b.name}</h3>
       <p className="mt-3 text-sm leading-relaxed text-fg-muted">{b.blurb}</p>
 
-      <ul className="mt-5 flex flex-wrap gap-2">
-        {b.tags.map((t) => (
-          <li
-            key={t}
-            className="rounded-full border border-line px-2.5 py-1 text-[11px] text-fg-muted"
-          >
-            {t}
-          </li>
-        ))}
-      </ul>
 
       {b.href && (
         <span className="mt-auto inline-flex items-center gap-1.5 pt-6 text-xs uppercase tracking-[0.15em] text-fg-faint transition-colors group-hover:text-accent">
-          {b.external ? "jcitladvisory.com" : "Talk to us"}
+          {b.external ? new URL(b.href).hostname : "Talk to us"}
           <span
             aria-hidden
             className="transition-transform group-hover:translate-x-0.5"

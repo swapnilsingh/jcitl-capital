@@ -21,8 +21,7 @@
         "index": "01",
         "id": "advisory",
         "name": "Advisory",
-        "blurb": "Fundraise readiness, investor matching and transaction support, operating as JCiTL Advisory.",
-        "tags": ["Fundraise readiness", "Investor matching", "Structuring"],
+        "blurb": "Advisory for founders and businesses, run as JCiTL Advisory.",
         "href": "https://jcitladvisory.com",
         "external": true
       },
@@ -30,32 +29,28 @@
         "index": "02",
         "id": "venture-capital",
         "name": "Venture Capital",
-        "blurb": "Direct investment in early-stage companies with a well-evidenced edge.",
-        "tags": ["Pre-seed to Series A", "Thesis-led", "Hands-on support"],
+        "blurb": "Investing in early-stage companies.",
         "href": "/contact"
       },
       {
         "index": "03",
         "id": "private-equity",
         "name": "Private Equity",
-        "blurb": "Structured capital for profitable businesses that are ready to scale.",
-        "tags": ["Majority or minority", "Structured equity", "Board-level support"],
+        "blurb": "Investing in established, growing businesses.",
         "href": "/contact"
       },
       {
         "index": "04",
         "id": "mergers-and-acquisitions",
         "name": "Mergers & Acquisitions",
-        "blurb": "Advice on acquisitions, mergers and exits, from first conversation to close.",
-        "tags": ["Sell-side", "Buy-side", "Diligence & closing"],
+        "blurb": "Advising on mergers, acquisitions and exits.",
         "href": "/contact"
       },
       {
         "index": "05",
         "id": "it-services",
         "name": "JCiTL IT Services",
-        "blurb": "JCiTL IT Service Private Limited, the group's upcoming technology business.",
-        "tags": ["Software engineering", "Cloud & infrastructure", "Managed IT"],
+        "blurb": "Technology services for businesses, through JCiTL IT Service Private Limited.",
         "status": "Coming soon"
       }
     ]

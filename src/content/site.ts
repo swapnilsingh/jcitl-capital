@@ -21,7 +21,6 @@ export type BusinessCard = {
   id: string;
   name: string;
   blurb: string;
-  tags: string[];
   /** Omitted for businesses that aren't open yet; the card renders unlinked. */
   href?: string;
   external?: boolean;
