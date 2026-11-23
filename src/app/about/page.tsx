@@ -14,7 +14,7 @@ import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
-    "JCiTL is a diversified capital group operating across Advisory, Venture Capital, Private Equity, and M&A. The group, our principles, and our leadership.",
+    "JCiTL is the parent company of a growing group of specialist businesses. Our mission, our story, the principles we hold to, and our leadership.",
   path: "/about",
 });
 

@@ -1,11 +1,11 @@
 {
   "about": {
     "kicker": "About JCiTL",
-    "title": "One group. Four disciplines. A single standard.",
-    "lede": "JCiTL is the parent company behind a small group of specialist practices — Advisory, Venture Capital, Private Equity, and Mergers & Acquisitions — each built to serve a different part of the capital journey.",
-    "ledeClose": "Different disciplines, one standard of rigour and integrity.",
-    "pillarsCta": { "label": "See what each practice does", "href": "/businesses" },
-    "mission": "Capital should never be the reason a good idea, a good business, or a good deal doesn't go through. We built JCiTL to remove that friction, one discipline at a time.",
+    "title": "One group. Many ventures. A single standard.",
+    "lede": "JCiTL is the parent company of a growing family of specialist businesses. Each one is built to lead in its own field, and each one is held to the same standard of rigour, integrity, and care.",
+    "ledeClose": "Different businesses, one shared standard.",
+    "pillarsCta": { "label": "Explore our businesses", "href": "/businesses" },
+    "mission": "We build and back businesses that create lasting value for the people they serve, the people who work in them, and the communities around them. Every company under JCiTL is built to earn trust and keep it.",
     "sections": {
       "mission": { "kicker": "Our mission" },
       "story": { "title": "Our Story" },
@@ -13,57 +13,57 @@
       "philosophy": { "title": "Our Philosophy" },
       "team": {
         "title": "Leadership",
-        "lede": "The person who does the work leads every engagement personally."
+        "lede": "Leadership that stays close to the work, across every business in the group."
       },
       "cta": { "title": "Get in touch with us." }
     },
     "story": [
-      "JCiTL began as a single practice bridging founders and investors, and has since grown into a small group of specialist businesses. Advisory, Venture Capital, Private Equity, and Mergers & Acquisitions now operate as distinct practices under one parent, each led by people who work the deal personally rather than handing it downstream.",
-      "We built it this way because capital problems rarely arrive in one shape. A founder raising a seed round needs something different from a business preparing for a private equity round, and a family office weighing a stake needs something different again from two companies negotiating a merger. Housing these disciplines under one group lets each one specialise, while sharing the same standard of diligence, confidentiality, and follow-through.",
-      "Every practice under JCiTL is run the same way: the person who does the work leads the engagement personally, and the firm's name only goes behind an opportunity once it has actually earned it."
+      "JCiTL began as a single practice and has grown into a group of specialist businesses. Each operates as its own company, with its own focus, its own team, and the freedom to go deep in the field it serves.",
+      "We chose this structure because no single business can do everything well. Giving each venture its own identity lets it specialise. Keeping them under one parent means they share the same values, the same governance, and the same long-term view.",
+      "The group keeps growing. As we move into new sectors, starting with JCiTL IT Service Private Limited, every new venture inherits the same commitment: do the work properly, stand behind it, and build relationships meant to last."
     ],
     "values": [
       {
         "title": "Quality over Quantity",
-        "body": "We would rather run fewer engagements well than many engagements adequately, across every practice in the group."
+        "body": "We would rather do fewer things exceptionally well than many things adequately, in every business we run."
       },
       {
         "title": "Rigorous by Default",
-        "body": "Each practice applies its own diligence framework, refined constantly with the market it operates in."
+        "body": "Every business in the group applies discipline and diligence to its work, and keeps refining how it does so."
       },
       {
-        "title": "Conviction, Backed by Credibility",
-        "body": "If a practice takes on a mandate, the group is prepared to put its credibility behind it."
+        "title": "Built for the Long Term",
+        "body": "We make decisions for durable value, not short-term wins, for our partners, our people, and the group."
       },
       {
-        "title": "One Standard, Four Disciplines",
-        "body": "Advisory, Venture Capital, Private Equity, and M&A are run separately, but never to a different standard."
+        "title": "One Standard, Every Business",
+        "body": "Each venture runs independently, but none is ever held to a different standard."
       }
     ],
     "philosophy": [
       {
         "title": "We prefer calling our clients 'our partners.'",
-        "body": "We do not think in terms of one-time transactions. Every relationship any practice under JCiTL takes on, we intend to keep and bring meaningful value to."
+        "body": "We do not think in terms of one-time transactions. Every relationship a JCiTL business takes on, we intend to keep and to add real value to."
       },
       {
         "title": "Elevation in Every Engagement",
-        "body": "Every mandate we take on, whether raised through Advisory, backed through Venture Capital, structured through Private Equity, or closed through M&A, should leave the client better positioned than before."
+        "body": "Whatever the business and whatever the brief, every engagement should leave our partners better placed than before."
       },
       {
-        "title": "Integrity Across the Table",
-        "body": "Every party at the table deserves the same regard from us, whether they are a founder, an investor, an acquirer, or a target."
+        "title": "Integrity in Every Interaction",
+        "body": "Everyone we deal with, whether client, partner, colleague, or counterparty, gets the same honesty and respect from us."
       },
       {
         "title": "We Succeed Only When You Do",
-        "body": "We do not win unless our clients do. Every practice in the group is built around that outcome."
+        "body": "We do not win unless our partners do. Every business in the group is built around that outcome."
       },
       {
-        "title": "Access and Assessment Are Our Responsibility",
-        "body": "We do the work of finding the right fit before we make an introduction or propose a structure, never the other way around."
+        "title": "Accountability Is Ours",
+        "body": "We own our commitments from start to finish, and we tell people plainly what we can and cannot do."
       },
       {
         "title": "Our Name, Our Care",
-        "body": "Every mandate we take on carries the JCiTL name attached to it. We handle each one with the seriousness that deserves."
+        "body": "Everything a JCiTL business does carries the JCiTL name. We treat that name with the seriousness it deserves."
       }
     ],
     "team": [
@@ -71,7 +71,7 @@
         "name": "Swapnil Singh",
         "role": "Managing Director & Principal",
         "image": "/team/swapnil-singh-MD.jpeg",
-        "bio": "Leads engagements personally across the group's practices — Advisory, Venture Capital, Private Equity, and M&A."
+        "bio": "Leads the JCiTL group, setting its strategy and governance and steering growth across its businesses."
       }
     ]
   }

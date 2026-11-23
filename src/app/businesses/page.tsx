@@ -10,7 +10,7 @@ import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Our Businesses",
   description:
-    "Four specialist practices under the JCiTL group: Advisory, Venture Capital, Private Equity, and Mergers & Acquisitions.",
+    "The specialist businesses of the JCiTL group: Advisory, Venture Capital, Private Equity, Mergers & Acquisitions, and the upcoming JCiTL IT Service Private Limited.",
   path: "/businesses",
 });
 
@@ -44,6 +44,11 @@ export default function BusinessesPage() {
               <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
                 {/* Left — heading, sticky on desktop */}
                 <div className="lg:sticky lg:top-28 lg:self-start">
+                  {b.status && (
+                    <span className="mb-5 inline-flex items-center rounded-full border border-accent-dim/60 px-3 py-1 text-xs uppercase tracking-[0.15em] text-accent">
+                      {b.status}
+                    </span>
+                  )}
                   <SectionHeader
                     kicker={b.kicker}
                     title={b.title}
