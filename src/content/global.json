@@ -1,6 +1,10 @@
 {
   "nav": [
     {
+      "label": "Home",
+      "href": "/"
+    },
+    {
       "label": "Businesses",
       "href": "/#businesses"
     },
