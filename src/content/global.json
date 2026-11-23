@@ -1,68 +1,24 @@
 {
   "nav": [
     {
-      "label": "Home",
-      "href": "/"
+      "label": "Businesses",
+      "href": "/#businesses"
     },
     {
       "label": "About",
-      "href": "/about",
-      "sections": [
-        {
-          "label": "Our Mission",
-          "href": "/about#mission"
-        },
-        {
-          "label": "Our Story",
-          "href": "/about#story"
-        },
-        {
-          "label": "What We Hold To",
-          "href": "/about#standard"
-        },
-        {
-          "label": "Leadership",
-          "href": "/about#team"
-        }
-      ]
-    },
-    {
-      "label": "Businesses",
-      "href": "/businesses",
-      "sections": [
-        {
-          "label": "Advisory",
-          "href": "/businesses#advisory"
-        },
-        {
-          "label": "Venture Capital",
-          "href": "/businesses#venture-capital"
-        },
-        {
-          "label": "Private Equity",
-          "href": "/businesses#private-equity"
-        },
-        {
-          "label": "Mergers & Acquisitions",
-          "href": "/businesses#mergers-and-acquisitions"
-        },
-        {
-          "label": "IT Services (Coming soon)",
-          "href": "/businesses#it-services"
-        }
-      ]
-    },
-    {
-      "label": "Contact",
-      "href": "/contact"
+      "href": "/#about"
     },
     {
       "label": "Careers",
       "href": "/careers"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
     }
   ],
   "footer": {
-    "blurb": "JCiTL is the parent company of a group of specialist businesses across advisory, venture capital, private equity, M&A, and, soon, IT services, each held to one standard of rigour and integrity.",
+    "blurb": "JCiTL is the parent company of a group of specialist businesses in advisory, investment and, soon, technology.",
     "email": "info@jcitl.com",
     "social": [
       {

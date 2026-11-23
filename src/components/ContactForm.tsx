@@ -22,9 +22,19 @@ declare global {
   }
 }
 
-const ROLE_OPTIONS = ["Founder or Startup", "Investor", "Partners", "Other"];
+// Which JCiTL business the enquiry is for. Submitted as `role` so the
+// Sheet columns stay unchanged.
+const ROLE_OPTIONS = [
+  "Advisory",
+  "Venture Capital",
+  "Private Equity",
+  "Mergers & Acquisitions",
+  "IT Services (coming soon)",
+  "Not sure / general",
+  "Other",
+];
 const SOURCE_OPTIONS = [
-  "Referral (founder, investor, or partner)",
+  "Referral",
   "LinkedIn",
   "Search engine",
   "Press or media",
@@ -249,7 +259,7 @@ export function ContactForm({
 
       <div>
         <label htmlFor="role" className={labelClass}>
-          Enquiring as
+          Which business?
         </label>
         <Select
           id="role"
@@ -276,7 +286,7 @@ export function ContactForm({
             id="roleOther"
             name="roleOther"
             type="text"
-            placeholder="How are you enquiring?"
+            placeholder="What is your enquiry about?"
             className={inputClass}
           />
         </div>

@@ -10,6 +10,14 @@ const nextConfig: NextConfig = {
     "*.ngrok.io",
     "*.ngrok.app",
   ],
+  // The site is a single landing page: the old standalone About and
+  // Businesses pages now live as sections on the home page.
+  async redirects() {
+    return [
+      { source: "/about", destination: "/#about", permanent: true },
+      { source: "/businesses", destination: "/#businesses", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

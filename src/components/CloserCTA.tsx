@@ -4,7 +4,7 @@ import { ArrowLink } from "./ArrowLink";
 
 export function CloserCTA() {
   return (
-    <section id="closer" className="relative z-10 border-t border-line">
+    <section id="closer" className="relative z-10 scroll-mt-24 border-t border-line">
       <div className="mx-auto max-w-6xl px-6 py-28 sm:py-36 lg:px-8">
         <div className="overflow-hidden rounded-2xl border border-line-strong bg-bg-elev/40 px-6 py-16 text-center sm:px-12 sm:py-24">
           <SectionHeader

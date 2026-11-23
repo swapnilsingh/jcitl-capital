@@ -13,9 +13,9 @@ export const SITE = {
   url: "https://jcitl.com",
   name: "JCiTL",
   legalName: "JCiTL Pvt Ltd",
-  title: "JCiTL — A Diversified Capital Group",
+  title: "JCiTL | Parent Company of Specialist Businesses",
   description:
-    "JCiTL is the parent group behind four specialist practices — Advisory, Venture Capital, Private Equity, and Mergers & Acquisitions — each built to move capital and ambition forward with rigour.",
+    "JCiTL is the parent company of a group of specialist businesses across advisory, venture capital, private equity, mergers and acquisitions and, soon, IT services.",
   locale: "en_US",
   twitterHandle: "@JCiTLOfficial",
   email: "info@jcitl.com",
@@ -26,8 +26,10 @@ export const SITE = {
     "https://x.com/JCiTLOfficial",
   ],
   keywords: [
-    "diversified capital group",
-    "investment holding company",
+    "JCiTL",
+    "JCiTL group",
+    "parent company",
+    "holding company",
     "advisory",
     "venture capital",
     "private equity",
@@ -40,6 +42,7 @@ export const SITE = {
     "Bengaluru venture capital",
     "India fundraising",
     "family office investment",
+    "IT services",
   ],
 } as const;
 
@@ -50,7 +53,7 @@ type PageMetaInput = {
   /** Page title fragment; rendered through the "%s · JCiTL" template. */
   title: string;
   description: string;
-  /** Route path, e.g. "/about" or "/" for home. */
+  /** Route path, e.g. "/contact" or "/" for home. */
   path: string;
   /**
    * Absolute <title> that bypasses the template. Use for the home page so it
