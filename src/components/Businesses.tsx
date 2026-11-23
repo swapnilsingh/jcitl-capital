@@ -59,7 +59,7 @@ export function Businesses() {
           {businessCards.items.map((b) => (
             <SlideIn key={b.id} from="up" className="h-full">
               {!b.href ? (
-                <div className={`${cardClass} border-dashed`}>
+                <div className={`${cardClass}${b.status ? " border-dashed" : ""}`}>
                   <CardBody b={b} />
                 </div>
               ) : b.external ? (
