@@ -4,7 +4,7 @@ import { SectionHeader } from "./SectionHeader";
 import { SlideIn } from "./motion/slide-in";
 import { CardIndex } from "./CardIndex";
 
-// Four-up card grid for the group's practices. Advisory opens its own
+// Card grid for the group's businesses. Advisory opens its own
 // external site (jcitladvisory.com); the rest jump to their section on
 // /businesses.
 export function Verticals() {
@@ -16,15 +16,20 @@ export function Verticals() {
           kicker={verticals.kicker}
           title={verticals.intro}
           showAccentLine={false}
-          highlights={[{ phrase: "One bridge", className: "text-accent" }]}
+          highlights={[{ phrase: "One shared standard.", className: "text-accent" }]}
         />
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:items-start">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:items-start">
           {verticals.items.map((v) => {
             const card = (
               <>
                 <div className="flex items-start justify-between gap-3">
                   <CardIndex n={v.index} />
+                  {v.status && (
+                    <span className="shrink-0 rounded-full border border-accent-dim/60 px-2.5 py-0.5 text-[10px] uppercase tracking-[0.15em] text-accent">
+                      {v.status}
+                    </span>
+                  )}
                 </div>
                 <h3 className="display mt-5 text-xl text-fg sm:text-2xl">
                   {v.name}

@@ -30,10 +30,10 @@ export default function CareersPage() {
             </h2>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-fg-muted">
               We don&apos;t run a standing job board — mandates get staffed as
-              they come in, across all four practices. If you think
-              you&apos;d be useful to Advisory, Venture Capital, Private
-              Equity, or M&amp;A, write to us directly with a short note on
-              what you&apos;d bring.
+              they come in, across every business in the group. If you
+              think you&apos;d be useful to any JCiTL business, including
+              our upcoming IT services venture, write to us directly with a
+              short note on what you&apos;d bring.
             </p>
             <div className="mt-8">
               <ArrowLink href="mailto:careers@jcitl.com">

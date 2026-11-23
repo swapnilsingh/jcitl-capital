@@ -1,8 +1,8 @@
 {
   "hero": {
     "kicker": "Our Businesses",
-    "title": "Four practices. One parent group.",
-    "lede": "JCiTL operates four specialist practices, each built to serve a different part of the capital journey — from an early raise to a structured exit."
+    "title": "Specialist businesses. One parent group.",
+    "lede": "JCiTL operates a growing group of specialist businesses, from Advisory, Venture Capital, Private Equity, and M&A to our upcoming technology venture, JCiTL IT Service Private Limited."
   },
   "verticals": [
     {
@@ -24,7 +24,11 @@
           "body": "Term sheets, structuring, and closing support once a deal is on the table."
         }
       ],
-      "cta": { "label": "Visit JCiTL Advisory", "href": "https://jcitladvisory.com", "external": true }
+      "cta": {
+        "label": "Visit JCiTL Advisory",
+        "href": "https://jcitladvisory.com",
+        "external": true
+      }
     },
     {
       "id": "venture-capital",
@@ -45,7 +49,10 @@
           "body": "Board seats and hands-on support where it's wanted, and space where it isn't."
         }
       ],
-      "cta": { "label": "Talk to the Venture Capital team", "href": "/contact" }
+      "cta": {
+        "label": "Talk to the Venture Capital team",
+        "href": "/contact"
+      }
     },
     {
       "id": "private-equity",
@@ -66,7 +73,10 @@
           "body": "Board-level support without operational overreach — the management team stays in charge of the business."
         }
       ],
-      "cta": { "label": "Talk to the Private Equity team", "href": "/contact" }
+      "cta": {
+        "label": "Talk to the Private Equity team",
+        "href": "/contact"
+      }
     },
     {
       "id": "mergers-and-acquisitions",
@@ -87,7 +97,35 @@
           "body": "Coordinating legal, financial, and commercial diligence through to a clean close."
         }
       ],
-      "cta": { "label": "Talk to the M&A team", "href": "/contact" }
+      "cta": {
+        "label": "Talk to the M&A team",
+        "href": "/contact"
+      }
+    },
+    {
+      "id": "it-services",
+      "kicker": "IT Services",
+      "status": "Coming soon",
+      "title": "Technology services, built to the same standard.",
+      "lede": "JCiTL IT Service Private Limited is the group's upcoming technology venture. It will help businesses build, run, and modernise the technology they depend on, with the same rigour and accountability as every JCiTL business.",
+      "focus": [
+        {
+          "title": "Software & product engineering",
+          "body": "Designing and building reliable software, from internal tools to customer-facing products."
+        },
+        {
+          "title": "Cloud & infrastructure",
+          "body": "Planning, migrating, and running infrastructure that scales with the business."
+        },
+        {
+          "title": "Managed IT & support",
+          "body": "Ongoing support and operations so teams can focus on their own work."
+        }
+      ],
+      "cta": {
+        "label": "Register your interest",
+        "href": "/contact"
+      }
     }
   ]
 }

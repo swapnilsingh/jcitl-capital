@@ -32,6 +32,7 @@ export type Vertical = {
   blurb: string;
   href: string;
   external?: boolean;
+  status?: string;
 };
 
 export type BusinessFocus = { title: string; body: string };
@@ -40,6 +41,7 @@ export type Business = {
   kicker: string;
   title: string;
   lede: string;
+  status?: string;
   focus: BusinessFocus[];
   cta: { label: string; href: string; external?: boolean };
 };

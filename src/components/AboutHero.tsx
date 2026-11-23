@@ -17,7 +17,7 @@ export function AboutHero() {
           per="word"
           preset="blur"
           highlights={[
-            { phrase: "Four disciplines.", className: "text-accent" },
+            { phrase: "Many ventures.", className: "text-accent" },
             { phrase: "single standard.", className: "text-red" },
           ]}
           className="display mt-7 max-w-4xl text-4xl leading-[1.1] text-fg sm:text-5xl sm:leading-[1.06]"

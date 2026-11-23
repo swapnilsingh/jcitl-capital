@@ -1,36 +1,82 @@
 {
   "nav": [
-    { "label": "Home", "href": "/" },
+    {
+      "label": "Home",
+      "href": "/"
+    },
     {
       "label": "About",
       "href": "/about",
       "sections": [
-        { "label": "Our Mission", "href": "/about#mission" },
-        { "label": "Our Story", "href": "/about#story" },
-        { "label": "What We Hold To", "href": "/about#standard" },
-        { "label": "Leadership", "href": "/about#team" }
+        {
+          "label": "Our Mission",
+          "href": "/about#mission"
+        },
+        {
+          "label": "Our Story",
+          "href": "/about#story"
+        },
+        {
+          "label": "What We Hold To",
+          "href": "/about#standard"
+        },
+        {
+          "label": "Leadership",
+          "href": "/about#team"
+        }
       ]
     },
     {
       "label": "Businesses",
       "href": "/businesses",
       "sections": [
-        { "label": "Advisory", "href": "/businesses#advisory" },
-        { "label": "Venture Capital", "href": "/businesses#venture-capital" },
-        { "label": "Private Equity", "href": "/businesses#private-equity" },
-        { "label": "Mergers & Acquisitions", "href": "/businesses#mergers-and-acquisitions" }
+        {
+          "label": "Advisory",
+          "href": "/businesses#advisory"
+        },
+        {
+          "label": "Venture Capital",
+          "href": "/businesses#venture-capital"
+        },
+        {
+          "label": "Private Equity",
+          "href": "/businesses#private-equity"
+        },
+        {
+          "label": "Mergers & Acquisitions",
+          "href": "/businesses#mergers-and-acquisitions"
+        },
+        {
+          "label": "IT Services (Coming soon)",
+          "href": "/businesses#it-services"
+        }
       ]
     },
-    { "label": "Contact", "href": "/contact" },
-    { "label": "Careers", "href": "/careers" }
+    {
+      "label": "Contact",
+      "href": "/contact"
+    },
+    {
+      "label": "Careers",
+      "href": "/careers"
+    }
   ],
   "footer": {
-    "blurb": "JCiTL is a diversified capital group operating across advisory, venture capital, private equity, and M&A — building and backing ambition with rigour.",
+    "blurb": "JCiTL is the parent company of a group of specialist businesses across advisory, venture capital, private equity, M&A, and, soon, IT services, each held to one standard of rigour and integrity.",
     "email": "info@jcitl.com",
     "social": [
-      { "label": "LinkedIn", "href": "https://www.linkedin.com/company/jcitl-pvt-ltd" },
-      { "label": "X", "href": "https://x.com/JCiTLOfficial" },
-      { "label": "YouTube", "href": "https://www.youtube.com/@JCiTLOfficial" }
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/company/jcitl-pvt-ltd"
+      },
+      {
+        "label": "X",
+        "href": "https://x.com/JCiTLOfficial"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/@JCiTLOfficial"
+      }
     ]
   }
 }
