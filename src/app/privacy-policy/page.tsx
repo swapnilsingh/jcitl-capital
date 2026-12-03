@@ -255,7 +255,7 @@ export default function PrivacyPolicyPage() {
             <div className="rounded-lg bg-bg-secondary p-6">
               <p className="text-sm text-fg"><strong>Name:</strong> Swapnil Singh</p>
               <p className="text-sm text-fg"><strong>Email:</strong> <a href="mailto:grievance@jcitl.com" className="text-fg underline decoration-from-font underline-offset-4 hover:text-accent">grievance@jcitl.com</a></p>
-              <p className="text-sm text-fg"><strong>Phone number:</strong> +91 89047 27909</p>
+              <p className="text-sm text-fg"><strong>Phone number:</strong> +91 80 4203 5393</p>
             </div>
           </div>
         </div>

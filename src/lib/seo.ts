@@ -19,6 +19,7 @@ export const SITE = {
   locale: "en_US",
   twitterHandle: "@JCiTLOfficial",
   email: "info@jcitl.com",
+  telephone: "+91-80-4203-5393",
   // Bengaluru, India — the group's base.
   areaServed: "IN",
   social: [
@@ -111,6 +112,7 @@ export function organizationSchema() {
     logo: `${SITE.url}/logo/white_logo.png`,
     description: SITE.description,
     email: SITE.email,
+    telephone: SITE.telephone,
     sameAs: SITE.social,
     address: {
       "@type": "PostalAddress",
@@ -122,6 +124,7 @@ export function organizationSchema() {
       "@type": "ContactPoint",
       contactType: "sales",
       email: SITE.email,
+      telephone: SITE.telephone,
       areaServed: SITE.areaServed,
       availableLanguage: ["English"],
     },
