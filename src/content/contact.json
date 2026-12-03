@@ -10,6 +10,11 @@
         "href": "mailto:info@jcitl.com"
       },
       {
+        "label": "Phone",
+        "value": "+91 80 4203 5393",
+        "href": "tel:+918042035393"
+      },
+      {
         "label": "Media & press",
         "value": "press@jcitl.com",
         "href": "mailto:press@jcitl.com"
