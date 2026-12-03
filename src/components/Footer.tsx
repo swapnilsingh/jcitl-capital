@@ -112,6 +112,12 @@ export function Footer() {
             >
               {footer.email}
             </a>
+            <a
+              href={footer.phoneHref}
+              className="mt-2 block font-serif text-lg text-fg hover:text-accent"
+            >
+              {footer.phone}
+            </a>
             <p className="mt-3 text-sm text-fg-faint">By appointment, globally.</p>
 
             <Kicker variant="section" className="mt-8 text-fg">
