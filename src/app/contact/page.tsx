@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { contact, footer } from "@/content/site";
-import { ContactForm } from "@/components/ContactForm";
 import { Kicker } from "@/components/Kicker";
 import { TextEffect } from "@/components/motion/text-effect";
 import { JsonLd } from "@/components/JsonLd";
@@ -43,9 +42,8 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* DOM order = mobile order; on desktop the form takes the right column. */}
       <section className="border-b border-line">
-        <div className="mx-auto grid max-w-6xl gap-12 px-6 py-24 sm:py-28 lg:grid-cols-[1fr_1fr] lg:grid-rows-[auto_auto_1fr] lg:gap-x-20 lg:px-8">
+        <div className="mx-auto grid max-w-6xl gap-12 px-6 py-24 sm:py-28 lg:grid-cols-[1fr_1fr] lg:gap-x-20 lg:px-8">
           {/* Direct channels */}
           <div className="lg:col-start-1 lg:row-start-1">
             <Kicker variant="eyebrow" className="text-fg-faint">
@@ -66,29 +64,8 @@ export default function ContactPage() {
             </ul>
           </div>
 
-          {/* Form */}
-          <div className="rounded-2xl border border-line-strong bg-bg-elev/40 p-8 sm:p-10 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-start">
-            <Kicker variant="eyebrow" className="text-fg-faint">
-              Send an enquiry
-            </Kicker>
-            <TextEffect
-              as="h2"
-              per="word"
-              preset="blur"
-              className="display mt-4 text-2xl text-fg"
-            >
-              Write to Us
-            </TextEffect>
-            <div className="mt-8">
-              <ContactForm recipient="info@jcitl.com" />
-            </div>
-            <p className="mt-6 text-sm leading-relaxed text-fg-faint">
-              All enquiries are kept confidential.
-            </p>
-          </div>
-
           {/* What happens next */}
-          <div className="lg:col-start-1 lg:row-start-2">
+          <div className="lg:col-start-2 lg:row-start-1">
             <Kicker variant="eyebrow" className="text-fg-faint">
               What happens next
             </Kicker>
@@ -110,7 +87,7 @@ export default function ContactPage() {
           </div>
 
           {/* Socials */}
-          <div className="lg:col-start-1 lg:row-start-3">
+          <div className="lg:col-start-1 lg:row-start-2">
             <Kicker variant="eyebrow" className="text-fg-faint">
               Socials
             </Kicker>

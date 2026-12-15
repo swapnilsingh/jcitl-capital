@@ -5,7 +5,7 @@ import { TextEffect } from "@/components/motion/text-effect";
 export const metadata: Metadata = {
   title: "Page not found",
   description:
-    "The page you were looking for could not be found. Return to JCiTL, the parent company of a group of specialist businesses.",
+    "The page you were looking for could not be found. Return to JCiTL Capital.",
 };
 
 export default function NotFound() {
@@ -38,7 +38,7 @@ export default function NotFound() {
           </TextEffect>
 
           <p className="mt-8 max-w-md text-base leading-relaxed text-fg-muted">
-            It may have moved or never existed. The rest of the group is one
+            It may have moved or never existed. The rest of the site is one
             click away.
           </p>
 
@@ -57,13 +57,13 @@ export default function NotFound() {
               className="group inline-flex items-center gap-2 text-sm text-fg-muted hover:text-fg"
             >
               <span className="border-b border-line-strong pb-1 transition-colors group-hover:border-fg">
-                Contact the group
+                Contact us
               </span>
             </Link>
           </div>
 
           <p className="mt-14 font-mono text-xs uppercase tracking-[0.18em] text-fg-faint">
-            — The principals, JCiTL
+            — JCiTL Capital
           </p>
         </div>
       </div>

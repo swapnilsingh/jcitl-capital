@@ -38,8 +38,8 @@ function CardBody({ b }: { b: BusinessCard }) {
   );
 }
 
-// Card grid for the group's businesses. Advisory opens its own site;
-// the investment businesses route to /contact; upcoming ones are unlinked.
+// Card grid for the areas JCiTL Capital will cover. Advisory links to its
+// pages on jcitl.com; the planned areas are unlinked.
 export function Businesses() {
   return (
     <section
@@ -55,7 +55,7 @@ export function Businesses() {
           highlights={[{ phrase: "One shared standard.", className: "text-accent" }]}
         />
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2">
           {businessCards.items.map((b) => (
             <SlideIn key={b.id} from="up" className="h-full">
               {!b.href ? (

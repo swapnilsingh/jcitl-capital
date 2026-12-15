@@ -5,7 +5,7 @@
       "href": "/"
     },
     {
-      "label": "Businesses",
+      "label": "What we'll cover",
       "href": "/#businesses"
     },
     {
@@ -13,16 +13,17 @@
       "href": "/#about"
     },
     {
-      "label": "Careers",
-      "href": "/careers"
-    },
-    {
       "label": "Contact",
       "href": "/contact"
+    },
+    {
+      "label": "JCiTL group",
+      "href": "https://jcitl.com",
+      "external": true
     }
   ],
   "footer": {
-    "blurb": "JCiTL is the parent company of a group of specialist businesses in advisory, investment and, soon, technology.",
+    "blurb": "JCiTL Capital is the capital business being built within the JCiTL group. It is not yet incorporated.",
     "email": "info@jcitl.com",
     "phone": "+91 80 4203 5393",
     "phoneHref": "tel:+918042035393",
@@ -38,6 +39,18 @@
       {
         "label": "YouTube",
         "href": "https://www.youtube.com/@JCiTLOfficial"
+      }
+    ],
+    "phones": [
+      {
+        "label": "India",
+        "value": "+91 80 4203 5393",
+        "href": "tel:+918042035393"
+      },
+      {
+        "label": "US",
+        "value": "+1 628 287 8615",
+        "href": "tel:+16282878615"
       }
     ]
   }
