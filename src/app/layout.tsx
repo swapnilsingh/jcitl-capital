@@ -5,7 +5,7 @@ import { SmoothScroll } from "@/components/SmoothScroll";
 import { Loader } from "@/components/Loader";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
-import { CookieAccessGate, CookieNotice } from "@/components/CookieNotice";
+import { ConsentGate, CookieNotice } from "@/components/CookieNotice";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE, organizationSchema, websiteSchema } from "@/lib/seo";
 import { Analytics } from "@vercel/analytics/next";
@@ -110,16 +110,16 @@ export default function RootLayout({
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <Loader />
         <div aria-hidden="true" className="site-bg" />
-        <CookieAccessGate>
-          <>
-            <SmoothScroll />
-            <Nav />
-            {children}
-            <Footer />
-          </>
-        </CookieAccessGate>
+        <SmoothScroll />
+        <Nav />
+        {children}
+        <Footer />
+        {/* Every page stays open whatever the visitor chooses. Analytics loads
+            only after Accept all. */}
         <CookieNotice />
-        <Analytics />
+        <ConsentGate>
+          <Analytics />
+        </ConsentGate>
       </body>
     </html>
   );
