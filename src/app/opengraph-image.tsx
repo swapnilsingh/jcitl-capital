@@ -57,7 +57,7 @@ export default function Image() {
               maxWidth: "1000px",
             }}
           >
-            One group. Specialist businesses.
+            JCiTL Capital
           </div>
           <div
             style={{
@@ -67,8 +67,7 @@ export default function Image() {
               lineHeight: 1.35,
             }}
           >
-            Advisory · Venture Capital · Private Equity · M&amp;A · IT
-            Services (coming soon)
+            Advisory · Venture Capital · Private Equity · M&amp;A
           </div>
         </div>
 
@@ -82,8 +81,8 @@ export default function Image() {
             color: "#6c6962",
           }}
         >
-          <span style={{ color: "#c2a06a" }}>jcitl.com</span>
-          <span>The JCiTL group</span>
+          <span style={{ color: "#c2a06a" }}>capital.jcitl.com</span>
+          <span>Part of the JCiTL group</span>
         </div>
       </div>
     ),

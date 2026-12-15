@@ -112,12 +112,18 @@ export function Footer() {
             >
               {footer.email}
             </a>
-            <a
-              href={footer.phoneHref}
-              className="mt-2 block font-serif text-lg text-fg hover:text-accent"
-            >
-              {footer.phone}
-            </a>
+            {footer.phones.map((p) => (
+              <a
+                key={p.href}
+                href={p.href}
+                className="mt-2 block font-serif text-lg text-fg hover:text-accent"
+              >
+                <span className="mr-2 align-middle font-sans text-[10px] uppercase tracking-[0.15em] text-fg-faint">
+                  {p.label}
+                </span>
+                {p.value}
+              </a>
+            ))}
             <p className="mt-3 text-sm text-fg-faint">By appointment, globally.</p>
 
             <Kicker variant="section" className="mt-8 text-fg">
@@ -144,13 +150,13 @@ export function Footer() {
         <div className="mt-14 flex flex-col gap-3 border-t border-line pt-6 text-xs text-fg-faint sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-4">
             <p>© {year} JCiTL. All rights reserved.</p>
-            <a href="/terms-of-use" className="text-fg-muted transition-colors hover:text-fg">
+            <a href="https://jcitl.com/terms-of-use" className="text-fg-muted transition-colors hover:text-fg">
               Terms of Use
             </a>
-            <a href="/privacy-policy" className="text-fg-muted transition-colors hover:text-fg">
+            <a href="https://jcitl.com/privacy-policy" className="text-fg-muted transition-colors hover:text-fg">
               Privacy Policy
             </a>
-            <a href="/cookie-policy" className="text-fg-muted transition-colors hover:text-fg">
+            <a href="https://jcitl.com/cookie-policy" className="text-fg-muted transition-colors hover:text-fg">
               Cookie Policy
             </a>
             <CookiePreferencesTrigger className="text-fg-muted transition-colors hover:text-fg" />

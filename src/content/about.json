@@ -1,24 +1,24 @@
 {
   "about": {
-    "kicker": "About JCiTL",
-    "mission": "We build and back businesses that create lasting value for the people they serve, the people who work in them, and the communities around them. Every company under JCiTL is built to earn trust and keep it.",
-    "summary": "JCiTL began as a single practice and has grown into a group of specialist businesses. Each runs as its own company, with its own team and focus, so it can go deep in the field it serves. Keeping them under one parent means they share the same values, the same governance and the same long-term view.",
+    "kicker": "About JCiTL Capital",
+    "mission": "We want to back and advise businesses that create lasting value for the people they serve, the people who work in them, and the communities around them.",
+    "summary": "JCiTL Capital grows out of JCiTL's advisory work with founders and investors. It is being set up as its own business within the JCiTL group, and it is not yet incorporated. Until it is, this site describes what it plans to do, nothing more.",
     "values": [
       {
         "title": "Quality over Quantity",
-        "body": "We would rather do fewer things exceptionally well than many things adequately, in every business we run."
+        "body": "We would rather do fewer things exceptionally well than many things adequately."
       },
       {
         "title": "Rigorous by Default",
-        "body": "Every business in the group applies discipline and diligence to its work, and keeps refining how it does so."
+        "body": "Every area will apply discipline and diligence to its work, and keep refining how it does so."
       },
       {
         "title": "Built for the Long Term",
-        "body": "We make decisions for durable value, not short-term wins, for our partners, our people, and the group."
+        "body": "We make decisions for durable value, not short-term wins, for our partners and our people."
       },
       {
-        "title": "One Standard, Every Business",
-        "body": "Each venture runs independently, but none is ever held to a different standard."
+        "title": "One Standard, Every Area",
+        "body": "Advisory, venture capital, private equity and M&A will each be held to the same standard."
       }
     ],
     "leadership": {
@@ -30,7 +30,7 @@
         "name": "Swapnil Singh",
         "role": "Managing Director & Principal",
         "image": "/team/swapnil-singh-MD.jpeg",
-        "bio": "Leads the JCiTL group, setting its strategy and governance and steering growth across its businesses."
+        "bio": "Leads the JCiTL group and is setting up JCiTL Capital."
       }
     ]
   }

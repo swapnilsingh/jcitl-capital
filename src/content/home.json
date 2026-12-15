@@ -1,10 +1,10 @@
 {
   "hero": {
-    "kicker": "The JCiTL Group",
-    "title": "One group. Specialist businesses. A single standard.",
-    "lede": "Ideas need advice. Ambition needs capital. Growth needs technology. JCiTL brings all three under one name you can trust.",
+    "kicker": "JCiTL Capital",
+    "title": "Capital, advice and judgement, under one standard.",
+    "lede": "JCiTL Capital is the capital business we are building within the JCiTL group, from Bengaluru. It is not yet incorporated. This site shares what it will cover.",
     "primary": {
-      "label": "Explore our businesses",
+      "label": "What we'll cover",
       "href": "#businesses"
     },
     "secondary": {
@@ -13,48 +13,44 @@
     }
   },
   "businesses": {
-    "kicker": "Our Businesses",
-    "title": "Five businesses. One shared standard.",
-    "note": "Not sure which business fits? Tell us what you need and we will point you to the right team.",
+    "kicker": "What we'll cover",
+    "title": "Four areas. One shared standard.",
+    "note": "JCiTL Capital is not yet incorporated. This site gives general information about what it plans to do. Nothing on it is an offer of, or an invitation to make, any investment.",
     "items": [
       {
         "index": "01",
         "id": "advisory",
         "name": "Advisory",
-        "blurb": "Advisory for founders and businesses."
+        "status": "Operating",
+        "blurb": "Helping Indian startups, from pre-seed to Series A, become investment-ready and meet investors who fit. This work runs today through JCiTL.",
+        "href": "https://jcitl.com/about",
+        "external": true
       },
       {
         "index": "02",
         "id": "venture-capital",
         "name": "Venture Capital",
-        "blurb": "Investing in early-stage companies.",
-        "href": "/contact"
+        "status": "Planned",
+        "blurb": "A focus on early-stage companies."
       },
       {
         "index": "03",
         "id": "private-equity",
         "name": "Private Equity",
-        "blurb": "Investing in established, growing businesses.",
-        "href": "/contact"
+        "status": "Planned",
+        "blurb": "A focus on established, growing businesses."
       },
       {
         "index": "04",
         "id": "mergers-and-acquisitions",
         "name": "Mergers & Acquisitions",
-        "blurb": "Advising on mergers, acquisitions and exits.",
-        "href": "/contact"
-      },
-      {
-        "index": "05",
-        "id": "it-services",
-        "name": "IT Services",
-        "blurb": "Technology services for businesses.",
-        "status": "Coming soon"
+        "status": "Planned",
+        "blurb": "Advice on mergers, acquisitions and exits."
       }
     ]
   },
   "closerCta": {
-    "headline": "Different businesses. One standard of care.",
+    "headline": "Building carefully. One standard of care.",
     "cta": {
       "label": "Get in touch",
       "href": "/contact"

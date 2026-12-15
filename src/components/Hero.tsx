@@ -44,7 +44,7 @@ export function Hero() {
               as="h1"
               per="word"
               preset="blur"
-              highlightPhrase="Specialist businesses."
+              highlightPhrase="one standard."
               highlightClassName="text-accent"
               className="display mt-8 text-[2.1rem] leading-[1.1] text-fg sm:text-5xl sm:leading-[1.04] lg:mt-6 lg:text-[3.5rem]"
             >

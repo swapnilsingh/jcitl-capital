@@ -12,7 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
     { path: "/", priority: 1.0, changeFrequency: "weekly" },
     { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
-    { path: "/careers", priority: 0.6, changeFrequency: "weekly" },
   ];
 
   return routes.map(({ path, priority, changeFrequency }) => ({

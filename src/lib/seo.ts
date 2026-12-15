@@ -10,12 +10,12 @@ import type { Metadata } from "next";
  */
 
 export const SITE = {
-  url: "https://jcitl.com",
-  name: "JCiTL",
+  url: "https://capital.jcitl.com",
+  name: "JCiTL Capital",
   legalName: "JCiTL Pvt Ltd",
-  title: "JCiTL | Parent Company of Specialist Businesses",
+  title: "JCiTL Capital | Advisory, Venture Capital, Private Equity and M&A",
   description:
-    "JCiTL is the parent company of a group of specialist businesses across advisory, venture capital, private equity, mergers and acquisitions and, soon, IT services.",
+    "JCiTL Capital is the capital business being built within the JCiTL group in Bengaluru, covering advisory, venture capital, private equity and M&A. It is not yet incorporated.",
   locale: "en_US",
   twitterHandle: "@JCiTLOfficial",
   email: "info@jcitl.com",
@@ -27,28 +27,16 @@ export const SITE = {
     "https://x.com/JCiTLOfficial",
   ],
   keywords: [
+    "JCiTL Capital",
     "JCiTL",
-    "JCiTL group",
-    "parent company",
-    "holding company",
     "advisory",
     "venture capital",
     "private equity",
     "mergers and acquisitions",
-    "M&A advisory",
-    "startup fundraising",
-    "transaction advisory",
-    "due diligence",
-    "Bangalore startups",
-    "Bengaluru venture capital",
-    "India fundraising",
-    "family office investment",
-    "IT services",
+    "Bengaluru",
   ],
 } as const;
 
-// The group's advisory practice, operating under its own brand/domain.
-export const ADVISORY_URL = "https://jcitladvisory.com";
 
 type PageMetaInput = {
   /** Page title fragment; rendered through the "%s · JCiTL" template. */
@@ -107,7 +95,6 @@ export function organizationSchema() {
     "@type": "Organization",
     "@id": `${SITE.url}/#organization`,
     name: SITE.name,
-    legalName: SITE.legalName,
     url: SITE.url,
     logo: `${SITE.url}/logo/white_logo.png`,
     description: SITE.description,
@@ -122,19 +109,18 @@ export function organizationSchema() {
     },
     contactPoint: {
       "@type": "ContactPoint",
-      contactType: "sales",
+      contactType: "enquiries",
       email: SITE.email,
       telephone: SITE.telephone,
       areaServed: SITE.areaServed,
       availableLanguage: ["English"],
     },
-    subOrganization: [
-      {
-        "@type": "Organization",
-        name: "JCiTL Advisory",
-        url: ADVISORY_URL,
-      },
-    ],
+    // JCiTL Capital is not yet incorporated, so no legalName is given.
+    parentOrganization: {
+      "@type": "Organization",
+      name: "JCiTL",
+      url: "https://jcitl.com",
+    },
   };
 }
 

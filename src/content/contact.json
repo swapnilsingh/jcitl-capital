@@ -1,8 +1,8 @@
 {
   "contact": {
     "kicker": "Contact",
-    "title": "Start a conversation with the group.",
-    "lede": "Tell us what you're working on, whether it's Advisory, Venture Capital, Private Equity, M&A or IT Services (coming soon), and the right team will respond personally.",
+    "title": "Start a conversation with JCiTL Capital.",
+    "lede": "Questions about our advisory work or our plans for capital? Write or call, and we will respond personally. We are not accepting investments.",
     "channels": [
       {
         "label": "General enquiries",
@@ -10,19 +10,19 @@
         "href": "mailto:info@jcitl.com"
       },
       {
-        "label": "Phone",
+        "label": "Phone (India)",
         "value": "+91 80 4203 5393",
         "href": "tel:+918042035393"
+      },
+      {
+        "label": "Phone (US)",
+        "value": "+1 628 287 8615",
+        "href": "tel:+16282878615"
       },
       {
         "label": "Media & press",
         "value": "press@jcitl.com",
         "href": "mailto:press@jcitl.com"
-      },
-      {
-        "label": "Careers",
-        "value": "careers@jcitl.com",
-        "href": "mailto:careers@jcitl.com"
       }
     ],
     "steps": [
