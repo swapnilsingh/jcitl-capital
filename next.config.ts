@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/about", destination: "/#about", permanent: true },
       { source: "/businesses", destination: "/#businesses", permanent: true },
+      // Rejecting cookies no longer closes the site; send old links to the policy.
+      { source: "/cookie-rejected", destination: "/cookie-policy", permanent: true },
     ];
   },
 };

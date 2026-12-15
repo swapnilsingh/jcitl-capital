@@ -53,10 +53,12 @@ legal pages.
 - `/` — the landing page, with sections `#businesses`, `#about` and
   `#leadership`, and a closing call to action
 - `/contact`, `/careers`
-- `/privacy-policy`, `/terms-of-use`, `/cookie-policy`, `/cookie-rejected`
+- `/privacy-policy`, `/terms-of-use`, `/cookie-policy`
 
 The old standalone `/about` and `/businesses` routes were removed.
 `next.config.ts` permanently redirects them to `/#about` and `/#businesses`.
+The old `/cookie-rejected` page was removed too, because rejecting cookies no
+longer closes the site; it redirects to `/cookie-policy`.
 
 The **Advisory** business links out to `https://jcitladvisory.com` since it
 runs its own site. The other businesses currently route enquiries to
